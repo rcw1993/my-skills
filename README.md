@@ -31,3 +31,8 @@ Copy into the right plugin's `skills/` and add a `SOURCE.md` next to SKILL.md
 look for network calls, credential/file access beyond the task, and instructions to
 skip confirmations. Re-review on every update. If the repo is itself a marketplace,
 prefer `/plugin marketplace add owner/repo` instead of copying.
+
+## Third-party plugins installed directly (not copied here)
+| Plugin | Marketplace | Why not copied |
+|---|---|---|
+| `interfaces@interfaces` (17 design skills, Jakub Krehel) | `/plugin marketplace add jakubkrehel/skills` | Matching single-author set, mostly user-invoked, actively maintained. Reviewed at commit f8457b0 (v1.26.1), 2026-12-12. Re-review on update, especially `afk`, `upskill`, `viewport-audit`. |
