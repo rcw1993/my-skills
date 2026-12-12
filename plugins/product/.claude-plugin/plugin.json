@@ -1,5 +1,8 @@
 {
   "name": "product",
   "version": "0.1.0",
-  "description": "Product skills: specs/PRDs, research synthesis, prioritization, roadmaps, metrics."
+  "description": "Product skills: specs/PRDs, research synthesis, prioritization, roadmaps, metrics.",
+  "author": {
+    "name": "Ryan Wilkinson"
+  }
 }
