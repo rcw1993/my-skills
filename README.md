@@ -11,15 +11,18 @@ plugins/
 ```
 
 ## Install (once per machine)
+This Mac uses the local folder (edits apply without pushing). Other machines use GitHub
+(`gh auth login` first, since the repo is private):
 ```
-/plugin marketplace add ~/code/my-skills
+/plugin marketplace add ~/code/my-skills        # this Mac
+/plugin marketplace add rcw1993/my-skills       # any other machine
 /plugin install design@my-skills
 /plugin install engineering@my-skills
 /plugin install product@my-skills
 ```
 
 ## After adding or editing a skill
-Bump `version` in that plugin's `.claude-plugin/plugin.json`, commit, then
+Bump `version` in that plugin's `.claude-plugin/plugin.json`, commit, `git push`, then
 `/plugin marketplace update my-skills` and start a new session.
 
 ## Claude app
