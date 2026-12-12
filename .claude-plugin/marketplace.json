@@ -1,0 +1,10 @@
+{
+  "name": "my-skills",
+  "owner": { "name": "Ryan Wilkinson" },
+  "metadata": { "description": "Personal skills, organized by discipline." },
+  "plugins": [
+    { "name": "design",      "source": "./plugins/design",      "description": "Design skills" },
+    { "name": "engineering", "source": "./plugins/engineering", "description": "Engineering skills" },
+    { "name": "product",     "source": "./plugins/product",     "description": "Product skills" }
+  ]
+}

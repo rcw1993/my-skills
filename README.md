@@ -1,17 +1,33 @@
 # my-skills
 
-Source of truth for my Claude skills.
+A local Claude Code plugin marketplace: one plugin per discipline.
 
-- `skills/` — skills I wrote (one folder each, with a SKILL.md)
-- `vendored/` — skills copied from other repos. Each gets a `SOURCE.md`:
-  repo URL, commit SHA, date copied, and what I changed.
+```
+.claude-plugin/marketplace.json   ← the catalog
+plugins/
+  design/       skills/<name>/SKILL.md
+  engineering/  skills/<name>/SKILL.md
+  product/      skills/<name>/SKILL.md
+```
 
-## Use
-- Claude Code: `./link.sh` symlinks everything into `~/.claude/skills/`
-- Claude app: `./zip.sh <name>` → upload `dist/<name>.zip` in Settings → Capabilities → Skills
-- Third-party repos that ship as plugin marketplaces: prefer `/plugin marketplace add owner/repo`
-  over vendoring.
+## Install (once per machine)
+```
+/plugin marketplace add ~/code/my-skills
+/plugin install design@my-skills
+/plugin install engineering@my-skills
+/plugin install product@my-skills
+```
 
-## Before adding someone else's skill
-Read SKILL.md and everything in scripts/. Look for network calls, credential/file access
-outside the task, and instructions to skip confirmations. Re-review on every update.
+## After adding or editing a skill
+Bump `version` in that plugin's `.claude-plugin/plugin.json`, commit, then
+`/plugin marketplace update my-skills` and start a new session.
+
+## Claude app
+`./zip.sh <skill-name>` → upload `dist/<skill-name>.zip` in Settings → Capabilities → Skills.
+
+## Skills from other repos
+Copy into the right plugin's `skills/` and add a `SOURCE.md` next to SKILL.md
+(repo URL, commit SHA, date, what you changed). Read SKILL.md and all scripts first:
+look for network calls, credential/file access beyond the task, and instructions to
+skip confirmations. Re-review on every update. If the repo is itself a marketplace,
+prefer `/plugin marketplace add owner/repo` instead of copying.
