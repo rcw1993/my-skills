@@ -1,0 +1,16 @@
+{
+  "name": "rcw-engineering",
+  "version": "0.3.1",
+  "description": "Engineering skills: coding conventions, reviews, debugging, architecture, tooling.",
+  "author": {
+    "name": "Ryan Wilkinson"
+  },
+  "repository": "https://github.com/rcw1993/my-skills",
+  "keywords": [
+    "debugging",
+    "code-review",
+    "architecture",
+    "planning",
+    "principles"
+  ]
+}

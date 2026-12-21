@@ -1,6 +1,7 @@
 ---
 name: poteto-principles
-description: Lauren Tan's (poteto) engineering principles for design, architecture, verification, and agent delegation. Use when planning or designing a change, choosing between approaches, reviewing code or plans, refactoring, debugging, or when another skill says to load the principles. Triggers: "principles", "what would poteto do", "is this over-engineered", "how should I approach this".
+description: >-
+  Lauren Tan's (poteto) engineering principles for design, architecture, verification, and agent delegation. Use when planning or designing a change, choosing between approaches, reviewing code or plans, refactoring, debugging, or when another skill says to load the principles. Triggers: "principles", "what would poteto do", "is this over-engineered", "how should I approach this".
 ---
 
 # Engineering Principles (poteto)

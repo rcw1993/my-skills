@@ -83,7 +83,7 @@ Work through all sections, then present the full review. The user can redirect m
 - Give a recommended option and why, mapped to foundational-thinking principles
 - Ask whether the user agrees or wants a different direction
 
-When using `AskUserQuestion`, label each option with issue NUMBER and option LETTER. Recommended option is always first.
+When using a structured question tool (`AskUserQuestion` in Claude Code), label each option with issue NUMBER and option LETTER. Recommended option is always first.
 
 ## Interaction Rules
 

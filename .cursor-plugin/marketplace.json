@@ -1,0 +1,16 @@
+{
+  "name": "my-skills",
+  "owner": {
+    "name": "Ryan Wilkinson"
+  },
+  "metadata": {
+    "description": "Personal skills, organized by discipline."
+  },
+  "plugins": [
+    {
+      "name": "rcw-engineering",
+      "source": "plugins/engineering",
+      "description": "Engineering skills: coding conventions, reviews, debugging, architecture, tooling."
+    }
+  ]
+}

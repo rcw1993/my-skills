@@ -48,4 +48,4 @@ Load the `poteto-principles` skill and read `principles/fix-root-causes.md` befo
 
 ## After Fixing
 
-If this bug could recur or affected your understanding, capture the lesson: add it to the project's CLAUDE.md, save a memory, add a lint rule or test, or note a todo. The system should get smarter from every bug (see `encode-lessons-in-structure`).
+If this bug could recur or affected your understanding, capture the lesson: add it to the project's AGENTS.md or CLAUDE.md, save a memory, add a lint rule or test, or note a todo. The system should get smarter from every bug (see `encode-lessons-in-structure`).
